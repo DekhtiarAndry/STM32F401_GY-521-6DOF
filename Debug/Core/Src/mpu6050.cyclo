@@ -1,0 +1,2 @@
+../Core/Src/mpu6050.c:6:6:MPU6050_Init	1
+../Core/Src/mpu6050.c:34:6:MPU6050_Read_All	1
